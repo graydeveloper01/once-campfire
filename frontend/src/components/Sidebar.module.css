@@ -1,0 +1,128 @@
+.sidebar {
+    width: 260px;
+    background-color: #f8f9fa;
+    border-right: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    font-size: 0.95rem;
+    color: #4b5563;
+}
+
+.header {
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 700;
+    color: #111827;
+}
+
+.workspaceName {
+    font-size: 1.1rem;
+}
+
+.searchBar {
+    padding: 0 1rem 1rem;
+    position: relative;
+}
+
+.searchBar input {
+    width: 100%;
+    padding: 0.5rem 2rem 0.5rem 0.75rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    background-color: white;
+}
+
+.searchIcon {
+    position: absolute;
+    right: 1.5rem;
+    top: 50%;
+    transform: translateY(-70%);
+    font-size: 0.8rem;
+    color: #9ca3af;
+}
+
+.nav {
+    padding: 0 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.navItem {
+    padding: 0.4rem 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.navItem:hover {
+    background-color: #e5e7eb;
+}
+
+.section {
+    padding: 0.5rem 0;
+}
+
+.sectionHeader {
+    padding: 0 1rem;
+    font-size: 0.9rem;
+    color: #6b7280;
+    cursor: pointer;
+}
+
+.sectionTitle {
+    padding: 0.5rem 1rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #9ca3af;
+    letter-spacing: 0.05em;
+}
+
+.channelItem {
+    padding: 0.3rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    color: #4b5563;
+}
+
+.channelItem:hover {
+    background-color: #e5e7eb;
+}
+
+.channelItem.active {
+    background-color: #e5e7eb;
+    /* Or a slightly darker shade for active */
+    color: #111827;
+    font-weight: 500;
+}
+
+.hash {
+    color: #9ca3af;
+    font-size: 1.1rem;
+    line-height: 1;
+}
+
+.dmItem {
+    padding: 0.3rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.avatar {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+}
+
+.status {
+    width: 20px;
+    text-align: center;
+}

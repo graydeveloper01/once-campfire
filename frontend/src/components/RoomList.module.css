@@ -1,0 +1,38 @@
+.container {
+    width: 250px;
+    background-color: #f3f4f6;
+    border-right: 1px solid #e5e7eb;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.container h3 {
+    padding: 1rem;
+    margin: 0;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 1.1rem;
+    color: #1f2937;
+}
+
+.list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.item {
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+    color: #374151;
+    transition: background-color 0.2s;
+}
+
+.item:hover {
+    background-color: #e5e7eb;
+}
+
+.selected {
+    background-color: #dbeafe;
+    color: #2563eb;
+    font-weight: 500;
+}

@@ -93,5 +93,15 @@ Rails.application.routes.draw do
   get "webmanifest"    => "pwa#manifest"
   get "service-worker" => "pwa#service_worker"
 
+  namespace :api do
+    namespace :v1 do
+      resource :session, only: %i[ create destroy ]
+      resources :rooms, only: %i[ index show ] do
+        resources :messages, only: %i[ index create ]
+      end
+      resource :user, only: %i[ show update ]
+    end
+  end
+
   get "up" => "rails/health#show", as: :rails_health_check
 end

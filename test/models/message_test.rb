@@ -27,6 +27,15 @@ class MessageTest < ActiveSupport::TestCase
     assert_equal [], message_mentioning_a_non_member.mentionees
   end
 
+  test "broadcasts to room channel on create" do
+    room = rooms(:designers)
+    message = nil
+    
+    assert_broadcasts(RoomChannel.broadcasting_for(room), 1) do
+      message = create_new_message_in room
+    end
+  end
+
   private
     def create_new_message_in(room)
       room.messages.create!(creator: users(:jason), body: "Hello", client_message_id: "123")

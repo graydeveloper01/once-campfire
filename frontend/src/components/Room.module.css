@@ -1,0 +1,146 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    flex: 1;
+    background-color: white;
+}
+
+.tabs {
+    display: flex;
+    padding: 1rem 2rem 0;
+    border-bottom: 1px solid #f3f4f6;
+    gap: 1.5rem;
+}
+
+.tab {
+    padding-bottom: 0.5rem;
+    cursor: pointer;
+    color: #6b7280;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.activeTab {
+    color: #111827;
+    border-bottom: 2px solid #111827;
+}
+
+.header {
+    padding: 1.5rem 2rem;
+}
+
+.channelInfo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.header h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #111827;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.hash {
+    color: #9ca3af;
+    font-weight: 400;
+}
+
+.avatars {
+    display: flex;
+}
+
+.avatarGroup {
+    display: flex;
+    margin-left: 0.5rem;
+}
+
+.avatarPlaceholder {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    color: #374151;
+    border: 2px solid white;
+    margin-left: -8px;
+}
+
+.avatarPlaceholder:first-child {
+    margin-left: 0;
+}
+
+.description {
+    color: #6b7280;
+    margin: 0 0 1rem 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    max-width: 800px;
+}
+
+.actions {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.actionButton {
+    background-color: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    color: #374151;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.actionButton:hover {
+    background-color: #e5e7eb;
+}
+
+.summarizeButton {
+    background-color: #fdf4ff;
+    /* Light purple tint */
+    color: #9333ea;
+    border-color: #f0abfc;
+}
+
+.summarizeButton:hover {
+    background-color: #fae8ff;
+}
+
+.dateDivider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 0;
+    position: relative;
+}
+
+.dateDivider::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 1px;
+    background-color: #e5e7eb;
+    z-index: 0;
+}
+
+.dateDivider span {
+    background-color: white;
+    padding: 0 1rem;
+    color: #6b7280;
+    font-size: 0.85rem;
+    font-weight: 500;
+    z-index: 1;
+}

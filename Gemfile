@@ -42,6 +42,7 @@ gem "net-http-persistent"
 gem "kredis"
 gem "platform_agent"
 gem "thruster"
+gem "rack-cors"
 
 group :development, :test do
   gem "debug"

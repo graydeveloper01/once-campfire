@@ -48,6 +48,16 @@ For example:
     bin/setup
     bin/rails server
 
+## Documentation
+
+- [Rails backend rebuild guide](docs/backend-rebuild-guide.md) – step-by-step instructions for recreating the core backend (auth, rooms, DMs).
+- [Backend rebuild prompts](docs/backend-rebuild-prompts.md) – Codex prompts and validation steps for the backend rebuild.
+- [React frontend build guide](docs/frontend-react-guide.md) – how to construct the SPA targeting the rebuilt backend.
+- [Frontend React prompts](docs/frontend-react-prompts.md) – task-by-task prompts for the React implementation.
+- [Backend API guide](docs/backend-api.md) – authentication flows, endpoints, and webhook behavior for integrations.
+- [React migration plan](docs/react-migration-plan.md) – phased roadmap to expose JSON APIs for a React SPA.
+- [React migration prompts](docs/react-migration-prompts.md) – ready-to-run Codex prompts for completing each migration task.
+
 ## Worth Noting
 
 When you start Campfire for the first time, you’ll be guided through
